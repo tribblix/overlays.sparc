@@ -1,7 +1,8 @@
-VERSION=19
+VERSION=20
 NAME=Some web development utilities
 REQUIRES=cli-tools
 REQUIRES=gimp
 REQUIRES=gtk3
 REQUIRES=httpie
 REQUIRES=httpx
+REQUIRES=httpx2

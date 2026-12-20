@@ -22,7 +22,7 @@ borg|6||
 boto|1||
 cli-tools-extras|12||
 cli-tools|25||
-cloud-clients|16||
+cloud-clients|17||
 cloudsec|28||
 compression-utilities|1||
 core-tribblix|4||
@@ -100,7 +100,7 @@ scala|5||
 scikit-image|12||
 scikit-learn|9||
 scipy|8||
-security|37||
+security|38||
 server-manage|4||
 server|3||
 sphinx|15||
@@ -112,7 +112,7 @@ tomcat10|1||
 tomcat9|1||
 tribblix-tools|8||
 tuxpaint|3||
-webdev|19||
+webdev|20||
 x11-extras|17||
 x11-fonts|2||
 x11|31||
